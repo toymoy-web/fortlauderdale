@@ -39,11 +39,11 @@
 </div></div></nav>
 <script>
 function toggleMobileNav(){
-  var nav = document.getElementById('navLinks');
-  var btn = document.getElementById('hamburgerBtn');
-  var isOpen = nav.classList.toggle('open');
-  btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  document.documentElement.style.overflow = isOpen ? 'hidden' : '';
+ var nav = document.getElementById('navLinks');
+ var btn = document.getElementById('hamburgerBtn');
+ var isOpen = nav.classList.toggle('open');
+ btn.setAttribute('aria-expanded', isOpen? 'true' : 'false');
+ document.documentElement.style.overflow = isOpen? 'hidden' : '';
 }
 </script>
 <main id="main">
@@ -125,16 +125,16 @@ function toggleMobileNav(){
 <a aria-label="Call (954) 697-4920 now" class="floating-call" href="tel:+19546974920">☎</a>
 <script>
 (function(){
-  var fc = document.querySelector('.floating-call');
-  var ft = document.querySelector('footer');
-  if (!fc || !ft || !('IntersectionObserver' in window)) return;
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      fc.style.opacity = e.isIntersecting ? '0' : '1';
-      fc.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
-    });
-  }, {root: null, threshold: 0});
-  obs.observe(ft);
+ var fc = document.querySelector('.floating-call');
+ var ft = document.querySelector('footer');
+ if (!fc || !ft || !('IntersectionObserver' in window)) return;
+ var obs = new IntersectionObserver(function(entries){
+ entries.forEach(function(e){
+ fc.style.opacity = e.isIntersecting? '0' : '1';
+ fc.style.pointerEvents = e.isIntersecting? 'none' : 'auto';
+ });
+ }, {root: null, threshold: 0});
+ obs.observe(ft);
 })();
 </script>
 </body></html>

@@ -39,11 +39,11 @@
 </div></div></nav>
 <script>
 function toggleMobileNav(){
-  var nav = document.getElementById('navLinks');
-  var btn = document.getElementById('hamburgerBtn');
-  var isOpen = nav.classList.toggle('open');
-  btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  document.documentElement.style.overflow = isOpen ? 'hidden' : '';
+ var nav = document.getElementById('navLinks');
+ var btn = document.getElementById('hamburgerBtn');
+ var isOpen = nav.classList.toggle('open');
+ btn.setAttribute('aria-expanded', isOpen? 'true' : 'false');
+ document.documentElement.style.overflow = isOpen? 'hidden' : '';
 }
 </script>
 <main id="main">
@@ -52,7 +52,7 @@ function toggleMobileNav(){
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Sump Pump Repair &amp; Installation</div>
 <h1>Sump Pump Repair &amp; Installation in Fort Lauderdale, FL</h1>
 <p>A sump pump that fails during a storm is a flooding risk, not just an inconvenience. We repair and install sump pumps for canal-adjacent and low-lying properties, with battery backup options for power outages.</p>
-<div class="chips"><span class="chip">Same-day service.</span><span class="chip">Battery backup available.</span><span class="chip">Flat price before work.</span></div>
+<div class="chips"><span class="chip">Same-day service.</span><span class="chip">Battery backup available.</span><span class="chip">Price before work.</span></div>
 </div>
 <div class="herocall"><div class="lbl">Talk To A Plumber.</div><div class="num">(954) 697-4920</div><a class="btn" href="tel:+19546974920">Call Now</a></div>
 </div></div>
@@ -68,7 +68,7 @@ function toggleMobileNav(){
 <p>Float switch failure is the other common cause. The float that tells the pump when to turn on can stick, especially if sediment or debris has built up in the basin over time without routine checking.</p>
 <div class="midcta"><div><h3>Pump Not Keeping Up?</h3><p>We diagnose and repair or replace the same day in most cases.</p></div><a class="btn cobalt" href="tel:+19546974920">Call Now</a></div>
 <div class="kick">Process</div><h2 style="font-size:32px">How Service Works</h2>
-<div class="steps"><div class="step"><h3>Describe The Problem</h3><p>Tell us if it's not turning on, running constantly, or making noise.</p></div><div class="step"><h3>Inspect The Basin And Float</h3><p>We check the switch, the check valve, and the discharge line before assuming the pump itself has failed.</p></div><div class="step"><h3>Flat-Price Quote</h3><p>You approve a price before any repair or replacement work begins.</p></div><div class="step"><h3>Install And Test</h3><p>We run water through the system to confirm it cycles correctly before we leave.</p></div></div>
+<div class="steps"><div class="step"><h3>Describe The Problem</h3><p>Tell us if it's not turning on, running constantly, or making noise.</p></div><div class="step"><h3>Inspect The Basin And Float</h3><p>We check the switch, the check valve, and the discharge line before assuming the pump itself has failed.</p></div><div class="step"><h3>Flat-Price Quote</h3><p>You approve the price before any repair or replacement work begins.</p></div><div class="step"><h3>Install And Test</h3><p>We run water through the system to confirm it cycles correctly before we leave.</p></div></div>
 <div class="kick" style="margin-top:34px;display:block">Backup Power Options</div><h2 style="font-size:32px">Keeping It Running When The Power Doesn't</h2>
 <div class="boxgrid">
 <div class="sign"><h3>Battery Backup</h3><p>A battery backup system takes over automatically during an outage, buying time until power returns or the storm passes.</p></div>
@@ -92,7 +92,7 @@ function toggleMobileNav(){
 <h3>Sump Pump Failing?</h3>
 <p>Repair or replacement, same day in most cases.</p>
 <a class="btn" href="tel:+19546974920">(954) 697-4920</a>
-<ul><li>Flat price before work.</li><li>Battery backup options.</li><li>24/7 emergency line.</li></ul>
+<ul><li>Price before work.</li><li>Battery backup options.</li><li>24/7 emergency line.</li></ul>
 <div class="mini"><b>Local note:</b> Pump failures spike during hurricane season, tied directly to power outages during active storms.</div>
 </aside>
 </div></section>
@@ -132,16 +132,16 @@ function toggleMobileNav(){
 <a aria-label="Call (954) 697-4920 now" class="floating-call" href="tel:+19546974920">☎</a>
 <script>
 (function(){
-  var fc = document.querySelector('.floating-call');
-  var ft = document.querySelector('footer');
-  if (!fc || !ft || !('IntersectionObserver' in window)) return;
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      fc.style.opacity = e.isIntersecting ? '0' : '1';
-      fc.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
-    });
-  }, {root: null, threshold: 0});
-  obs.observe(ft);
+ var fc = document.querySelector('.floating-call');
+ var ft = document.querySelector('footer');
+ if (!fc || !ft || !('IntersectionObserver' in window)) return;
+ var obs = new IntersectionObserver(function(entries){
+ entries.forEach(function(e){
+ fc.style.opacity = e.isIntersecting? '0' : '1';
+ fc.style.pointerEvents = e.isIntersecting? 'none' : 'auto';
+ });
+ }, {root: null, threshold: 0});
+ obs.observe(ft);
 })();
 </script>
 </body></html>
